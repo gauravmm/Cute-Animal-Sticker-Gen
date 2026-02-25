@@ -1,0 +1,29 @@
+adj: grumpy
+animal: shiba inu
+batch_id: 0017_grumpy_shiba_inu
+images:
+- z-image_00857_.png
+- z-image_00858_.png
+- z-image_00859_.png
+- z-image_00860_.png
+- z-image_00861_.png
+- z-image_00862_.png
+- z-image_00863_.png
+- z-image_00864_.png
+- z-image_00865_.png
+- z-image_00866_.png
+- z-image_00867_.png
+- z-image_00868_.png
+- z-image_00869_.png
+- z-image_00870_.png
+- z-image_00871_.png
+- z-image_00872_.png
+pose: laying flat on its belly in a sploot
+prompt: A high-quality vector-style sticker of a grumpy shiba inu for a label printer,
+  laying flat on its belly in a sploot. big round eyes, oversized head, small chubby
+  body, soft rounded shapes, happy expression. Minimalist cartoon style, simple bold
+  graphic, thick bold black outlines, solid white fills with smooth greyscale shading.
+  Flat 2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: d43aabf2-606b-467e-b980-a3c29d21a5f0
+seed: 964562517

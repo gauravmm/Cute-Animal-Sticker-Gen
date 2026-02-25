@@ -1,0 +1,29 @@
+adj: chubby
+animal: kitten
+batch_id: 0006_chubby_kitten
+images:
+- z-image_00681_.png
+- z-image_00682_.png
+- z-image_00683_.png
+- z-image_00684_.png
+- z-image_00685_.png
+- z-image_00686_.png
+- z-image_00687_.png
+- z-image_00688_.png
+- z-image_00689_.png
+- z-image_00690_.png
+- z-image_00691_.png
+- z-image_00692_.png
+- z-image_00693_.png
+- z-image_00694_.png
+- z-image_00695_.png
+- z-image_00696_.png
+pose: sitting upright and waving a paw
+prompt: A high-quality vector-style sticker of a chubby kitten for a label printer,
+  sitting upright and waving a paw. big round eyes, oversized head, small chubby body,
+  soft rounded shapes, happy expression. Minimalist cartoon style, simple bold graphic,
+  thick bold black outlines, solid white fills with smooth greyscale shading. Flat
+  2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 3a8bc4f7-ba93-4269-86fb-3a2e4f4d0fbc
+seed: 2743718204

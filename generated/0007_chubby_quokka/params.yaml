@@ -1,0 +1,30 @@
+adj: chubby
+animal: quokka
+batch_id: 0007_chubby_quokka
+images:
+- z-image_00697_.png
+- z-image_00698_.png
+- z-image_00699_.png
+- z-image_00700_.png
+- z-image_00701_.png
+- z-image_00702_.png
+- z-image_00703_.png
+- z-image_00704_.png
+- z-image_00705_.png
+- z-image_00706_.png
+- z-image_00707_.png
+- z-image_00708_.png
+- z-image_00709_.png
+- z-image_00710_.png
+- z-image_00711_.png
+- z-image_00712_.png
+pose: standing on tiptoes reaching for something just out of frame
+prompt: A high-quality vector-style sticker of a chubby quokka for a label printer,
+  standing on tiptoes reaching for something just out of frame. big round eyes, oversized
+  head, small chubby body, soft rounded shapes, happy expression. Minimalist cartoon
+  style, simple bold graphic, thick bold black outlines, solid white fills with smooth
+  greyscale shading. Flat 2D graphic design, no texture, no halftone, isolated on
+  a pure white background, simplified expressive facial features, playful and adorable
+  aesthetic.
+prompt_id: dd9d5876-ce48-4e1d-b80e-0fe9aa45fe52
+seed: 1992353485

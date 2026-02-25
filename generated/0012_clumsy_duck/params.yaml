@@ -1,0 +1,29 @@
+adj: clumsy
+animal: duck
+batch_id: 0012_clumsy_duck
+images:
+- z-image_00777_.png
+- z-image_00778_.png
+- z-image_00779_.png
+- z-image_00780_.png
+- z-image_00781_.png
+- z-image_00782_.png
+- z-image_00783_.png
+- z-image_00784_.png
+- z-image_00785_.png
+- z-image_00786_.png
+- z-image_00787_.png
+- z-image_00788_.png
+- z-image_00789_.png
+- z-image_00790_.png
+- z-image_00791_.png
+- z-image_00792_.png
+pose: sneezing with its eyes squeezed shut
+prompt: A high-quality vector-style sticker of a clumsy duck for a label printer,
+  sneezing with its eyes squeezed shut. big round eyes, oversized head, small chubby
+  body, soft rounded shapes, happy expression. Minimalist cartoon style, simple bold
+  graphic, thick bold black outlines, solid white fills with smooth greyscale shading.
+  Flat 2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 37cc22fd-81d8-4c8a-8803-e394aa3c9c2b
+seed: 1929159775

@@ -1,0 +1,29 @@
+adj: sleepy
+animal: corgi
+batch_id: 0014_sleepy_corgi
+images:
+- z-image_00809_.png
+- z-image_00810_.png
+- z-image_00811_.png
+- z-image_00812_.png
+- z-image_00813_.png
+- z-image_00814_.png
+- z-image_00815_.png
+- z-image_00816_.png
+- z-image_00817_.png
+- z-image_00818_.png
+- z-image_00819_.png
+- z-image_00820_.png
+- z-image_00821_.png
+- z-image_00822_.png
+- z-image_00823_.png
+- z-image_00824_.png
+pose: wearing a tiny party hat
+prompt: A high-quality vector-style sticker of a sleepy corgi for a label printer,
+  wearing a tiny party hat. big round eyes, oversized head, small chubby body, soft
+  rounded shapes, happy expression. Minimalist cartoon style, simple bold graphic,
+  thick bold black outlines, solid white fills with smooth greyscale shading. Flat
+  2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: c6faa18d-39d3-44a4-8d27-33cf72f983e1
+seed: 804191532

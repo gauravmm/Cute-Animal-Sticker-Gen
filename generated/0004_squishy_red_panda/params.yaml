@@ -1,0 +1,29 @@
+adj: squishy
+animal: red panda
+batch_id: 0004_squishy_red_panda
+images:
+- z-image_00649_.png
+- z-image_00650_.png
+- z-image_00651_.png
+- z-image_00652_.png
+- z-image_00653_.png
+- z-image_00654_.png
+- z-image_00655_.png
+- z-image_00656_.png
+- z-image_00657_.png
+- z-image_00658_.png
+- z-image_00659_.png
+- z-image_00660_.png
+- z-image_00661_.png
+- z-image_00662_.png
+- z-image_00663_.png
+- z-image_00664_.png
+pose: wearing a tiny party hat
+prompt: A high-quality vector-style sticker of a squishy red panda for a label printer,
+  wearing a tiny party hat. big round eyes, oversized head, small chubby body, soft
+  rounded shapes, happy expression. Minimalist cartoon style, simple bold graphic,
+  thick bold black outlines, solid white fills with smooth greyscale shading. Flat
+  2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 1dccb883-f119-4cd6-b937-c4e114aae30d
+seed: 3707773033

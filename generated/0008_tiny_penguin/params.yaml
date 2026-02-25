@@ -1,0 +1,29 @@
+adj: tiny
+animal: penguin
+batch_id: 0008_tiny_penguin
+images:
+- z-image_00713_.png
+- z-image_00714_.png
+- z-image_00715_.png
+- z-image_00716_.png
+- z-image_00717_.png
+- z-image_00718_.png
+- z-image_00719_.png
+- z-image_00720_.png
+- z-image_00721_.png
+- z-image_00722_.png
+- z-image_00723_.png
+- z-image_00724_.png
+- z-image_00725_.png
+- z-image_00726_.png
+- z-image_00727_.png
+- z-image_00728_.png
+pose: doing a little spin with one leg raised
+prompt: A high-quality vector-style sticker of a tiny penguin for a label printer,
+  doing a little spin with one leg raised. big round eyes, oversized head, small chubby
+  body, soft rounded shapes, happy expression. Minimalist cartoon style, simple bold
+  graphic, thick bold black outlines, solid white fills with smooth greyscale shading.
+  Flat 2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 392bca02-b2ed-4721-adbc-1bb4c894f20d
+seed: 1459081879

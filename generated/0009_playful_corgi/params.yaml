@@ -1,0 +1,29 @@
+adj: playful
+animal: corgi
+batch_id: 0009_playful_corgi
+images:
+- z-image_00729_.png
+- z-image_00730_.png
+- z-image_00731_.png
+- z-image_00732_.png
+- z-image_00733_.png
+- z-image_00734_.png
+- z-image_00735_.png
+- z-image_00736_.png
+- z-image_00737_.png
+- z-image_00738_.png
+- z-image_00739_.png
+- z-image_00740_.png
+- z-image_00741_.png
+- z-image_00742_.png
+- z-image_00743_.png
+- z-image_00744_.png
+pose: sneezing with its eyes squeezed shut
+prompt: A high-quality vector-style sticker of a playful corgi for a label printer,
+  sneezing with its eyes squeezed shut. big round eyes, oversized head, small chubby
+  body, soft rounded shapes, happy expression. Minimalist cartoon style, simple bold
+  graphic, thick bold black outlines, solid white fills with smooth greyscale shading.
+  Flat 2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: f7a1e384-bfe3-4deb-9fab-5511a4bb85b7
+seed: 2714227257

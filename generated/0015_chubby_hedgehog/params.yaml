@@ -1,0 +1,30 @@
+adj: chubby
+animal: hedgehog
+batch_id: 0015_chubby_hedgehog
+images:
+- z-image_00825_.png
+- z-image_00826_.png
+- z-image_00827_.png
+- z-image_00828_.png
+- z-image_00829_.png
+- z-image_00830_.png
+- z-image_00831_.png
+- z-image_00832_.png
+- z-image_00833_.png
+- z-image_00834_.png
+- z-image_00835_.png
+- z-image_00836_.png
+- z-image_00837_.png
+- z-image_00838_.png
+- z-image_00839_.png
+- z-image_00840_.png
+pose: standing on tiptoes reaching for something just out of frame
+prompt: A high-quality vector-style sticker of a chubby hedgehog for a label printer,
+  standing on tiptoes reaching for something just out of frame. big round eyes, oversized
+  head, small chubby body, soft rounded shapes, happy expression. Minimalist cartoon
+  style, simple bold graphic, thick bold black outlines, solid white fills with smooth
+  greyscale shading. Flat 2D graphic design, no texture, no halftone, isolated on
+  a pure white background, simplified expressive facial features, playful and adorable
+  aesthetic.
+prompt_id: 740a25ec-261e-464a-ae4f-25a7759dcdb9
+seed: 818556517

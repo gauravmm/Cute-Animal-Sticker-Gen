@@ -1,0 +1,29 @@
+adj: squishy
+animal: otter
+batch_id: 0018_squishy_otter
+images:
+- z-image_00873_.png
+- z-image_00874_.png
+- z-image_00875_.png
+- z-image_00876_.png
+- z-image_00877_.png
+- z-image_00878_.png
+- z-image_00879_.png
+- z-image_00880_.png
+- z-image_00881_.png
+- z-image_00882_.png
+- z-image_00883_.png
+- z-image_00884_.png
+- z-image_00885_.png
+- z-image_00886_.png
+- z-image_00887_.png
+- z-image_00888_.png
+pose: looking over its shoulder with a smile
+prompt: A high-quality vector-style sticker of a squishy otter for a label printer,
+  looking over its shoulder with a smile. big round eyes, oversized head, small chubby
+  body, soft rounded shapes, happy expression. Minimalist cartoon style, simple bold
+  graphic, thick bold black outlines, solid white fills with smooth greyscale shading.
+  Flat 2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 75275f15-af1c-41d9-991c-7e259c52311d
+seed: 1804621472

@@ -1,0 +1,29 @@
+adj: round
+animal: shiba inu
+batch_id: 0011_round_shiba_inu
+images:
+- z-image_00761_.png
+- z-image_00762_.png
+- z-image_00763_.png
+- z-image_00764_.png
+- z-image_00765_.png
+- z-image_00766_.png
+- z-image_00767_.png
+- z-image_00768_.png
+- z-image_00769_.png
+- z-image_00770_.png
+- z-image_00771_.png
+- z-image_00772_.png
+- z-image_00773_.png
+- z-image_00774_.png
+- z-image_00775_.png
+- z-image_00776_.png
+pose: holding a small piece of fruit
+prompt: A high-quality vector-style sticker of a round shiba inu for a label printer,
+  holding a small piece of fruit. big round eyes, oversized head, small chubby body,
+  soft rounded shapes, happy expression. Minimalist cartoon style, simple bold graphic,
+  thick bold black outlines, solid white fills with smooth greyscale shading. Flat
+  2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: c8764875-01da-4855-b92b-d59d5d11107c
+seed: 1588804679

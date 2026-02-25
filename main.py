@@ -140,7 +140,6 @@ def run_batch(batch_id, adj, animal, pose, seed):
         "pose": pose,
         "seed": seed,
         "prompt": prompt_text,
-        "images": images,
     }
     (out_dir / "params.yaml").write_text(yaml.dump(params, default_flow_style=False))
 

@@ -1,0 +1,29 @@
+adj: chubby
+animal: capybara
+batch_id: 0001_chubby_capybara
+images:
+- z-image_00601_.png
+- z-image_00602_.png
+- z-image_00603_.png
+- z-image_00604_.png
+- z-image_00605_.png
+- z-image_00606_.png
+- z-image_00607_.png
+- z-image_00608_.png
+- z-image_00609_.png
+- z-image_00610_.png
+- z-image_00611_.png
+- z-image_00612_.png
+- z-image_00613_.png
+- z-image_00614_.png
+- z-image_00615_.png
+- z-image_00616_.png
+pose: staring directly at the viewer with wide blank eyes
+prompt: A high-quality vector-style sticker of a chubby capybara for a label printer,
+  staring directly at the viewer with wide blank eyes. big round eyes, oversized head,
+  small chubby body, soft rounded shapes, happy expression. Minimalist cartoon style,
+  simple bold graphic, thick bold black outlines, solid white fills with smooth greyscale
+  shading. Flat 2D graphic design, no texture, no halftone, isolated on a pure white
+  background, simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 73c3f235-fc40-42bb-9fe5-162336b82ed2
+seed: 3086736639

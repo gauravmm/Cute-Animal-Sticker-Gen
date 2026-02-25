@@ -1,0 +1,29 @@
+adj: fluffy
+animal: quokka
+batch_id: 0002_fluffy_quokka
+images:
+- z-image_00617_.png
+- z-image_00618_.png
+- z-image_00619_.png
+- z-image_00620_.png
+- z-image_00621_.png
+- z-image_00622_.png
+- z-image_00623_.png
+- z-image_00624_.png
+- z-image_00625_.png
+- z-image_00626_.png
+- z-image_00627_.png
+- z-image_00628_.png
+- z-image_00629_.png
+- z-image_00630_.png
+- z-image_00631_.png
+- z-image_00632_.png
+pose: holding a small piece of fruit
+prompt: A high-quality vector-style sticker of a fluffy quokka for a label printer,
+  holding a small piece of fruit. big round eyes, oversized head, small chubby body,
+  soft rounded shapes, happy expression. Minimalist cartoon style, simple bold graphic,
+  thick bold black outlines, solid white fills with smooth greyscale shading. Flat
+  2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 82d73b64-ca69-4a00-bb56-3924d851b33d
+seed: 884426108

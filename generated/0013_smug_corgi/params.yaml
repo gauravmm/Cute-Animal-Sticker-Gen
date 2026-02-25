@@ -1,0 +1,29 @@
+adj: smug
+animal: corgi
+batch_id: 0013_smug_corgi
+images:
+- z-image_00793_.png
+- z-image_00794_.png
+- z-image_00795_.png
+- z-image_00796_.png
+- z-image_00797_.png
+- z-image_00798_.png
+- z-image_00799_.png
+- z-image_00800_.png
+- z-image_00801_.png
+- z-image_00802_.png
+- z-image_00803_.png
+- z-image_00804_.png
+- z-image_00805_.png
+- z-image_00806_.png
+- z-image_00807_.png
+- z-image_00808_.png
+pose: holding a small steaming cup of coffee with both paws
+prompt: A high-quality vector-style sticker of a smug corgi for a label printer, holding
+  a small steaming cup of coffee with both paws. big round eyes, oversized head, small
+  chubby body, soft rounded shapes, happy expression. Minimalist cartoon style, simple
+  bold graphic, thick bold black outlines, solid white fills with smooth greyscale
+  shading. Flat 2D graphic design, no texture, no halftone, isolated on a pure white
+  background, simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 26c286ad-5e0c-4b3a-a367-743f529c1b5a
+seed: 3215836252

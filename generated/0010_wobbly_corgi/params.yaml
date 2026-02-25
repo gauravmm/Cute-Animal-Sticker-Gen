@@ -1,0 +1,29 @@
+adj: wobbly
+animal: corgi
+batch_id: 0010_wobbly_corgi
+images:
+- z-image_00745_.png
+- z-image_00746_.png
+- z-image_00747_.png
+- z-image_00748_.png
+- z-image_00749_.png
+- z-image_00750_.png
+- z-image_00751_.png
+- z-image_00752_.png
+- z-image_00753_.png
+- z-image_00754_.png
+- z-image_00755_.png
+- z-image_00756_.png
+- z-image_00757_.png
+- z-image_00758_.png
+- z-image_00759_.png
+- z-image_00760_.png
+pose: doing a little spin with one leg raised
+prompt: A high-quality vector-style sticker of a wobbly corgi for a label printer,
+  doing a little spin with one leg raised. big round eyes, oversized head, small chubby
+  body, soft rounded shapes, happy expression. Minimalist cartoon style, simple bold
+  graphic, thick bold black outlines, solid white fills with smooth greyscale shading.
+  Flat 2D graphic design, no texture, no halftone, isolated on a pure white background,
+  simplified expressive facial features, playful and adorable aesthetic.
+prompt_id: 53eb8785-2a42-4714-8a22-f2fa9a43fda6
+seed: 1035104902

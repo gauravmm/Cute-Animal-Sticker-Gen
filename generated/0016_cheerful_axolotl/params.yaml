@@ -1,0 +1,30 @@
+adj: cheerful
+animal: axolotl
+batch_id: 0016_cheerful_axolotl
+images:
+- z-image_00841_.png
+- z-image_00842_.png
+- z-image_00843_.png
+- z-image_00844_.png
+- z-image_00845_.png
+- z-image_00846_.png
+- z-image_00847_.png
+- z-image_00848_.png
+- z-image_00849_.png
+- z-image_00850_.png
+- z-image_00851_.png
+- z-image_00852_.png
+- z-image_00853_.png
+- z-image_00854_.png
+- z-image_00855_.png
+- z-image_00856_.png
+pose: tucked into a tiny teacup with just its head poking out
+prompt: A high-quality vector-style sticker of a cheerful axolotl for a label printer,
+  tucked into a tiny teacup with just its head poking out. big round eyes, oversized
+  head, small chubby body, soft rounded shapes, happy expression. Minimalist cartoon
+  style, simple bold graphic, thick bold black outlines, solid white fills with smooth
+  greyscale shading. Flat 2D graphic design, no texture, no halftone, isolated on
+  a pure white background, simplified expressive facial features, playful and adorable
+  aesthetic.
+prompt_id: aae4448d-2459-4e24-b4db-8eda282ec1ca
+seed: 1328146674
